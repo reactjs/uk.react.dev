@@ -336,7 +336,11 @@ function MyButton() {
 }
 ```
 
+<<<<<<< HEAD
 React знову викличе вашу функцію компонента. Цього разу «count» буде «1». Тоді це буде "2". І так далі.
+=======
+Calling `setCount` tells React to call your component function again. This is called a *re-render*. This time, `count` will be `1`. Then it will be `2`. And so on.
+>>>>>>> db4c455c987537e4f28a0ac10aa79f81e7756f05
 
 Якщо ви рендеритимете один і той самий компонент кілька разів, кожен матиме свій власний стан. Натисніть кожну кнопку окремо:
 
